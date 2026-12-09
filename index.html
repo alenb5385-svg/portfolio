@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALEN BABU | Student & Aspiring Web Developer</title>
+  <meta
+    name="description"
+    content="Personal portfolio of ALEN BABU, a passionate student and aspiring web developer interested in Web Development, Python Programming, and C Programming."
+  />
+  <meta
+    name="keywords"
+    content="ALEN BABU, Web Developer, Student Portfolio, Python Programming, C Programming, Internship"
+  />
+  <meta name="author" content="ALEN BABU" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="ALEN BABU | Student & Aspiring Web Developer" />
+  <meta
+    property="og:description"
+    content="Portfolio showcasing web development projects, programming skills, and internship readiness."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="ALEN BABU Home">
+        <span class="logo-bracket">&lt;</span>ALEN<span class="logo-accent">.DEV</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Let's Connect</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot"></span>
+            <span>Open to Internship Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">ALEN BABU</span>.
+          </h1>
+
+          <p class="hero-headline">
+            <span id="typedHeadline">Student | Aspiring Web Developer | Programmer</span>
+            <span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-intro">
+            I'm a passionate student interested in web development and programming. I enjoy
+            exploring technologies, developing creative solutions, and building websites. I'm
+            constantly learning and looking forward to gaining real-world experience through
+            internship opportunities.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a href="#resume" class="btn btn-secondary" id="heroDownloadResume">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Links">
+            <!-- Replace '#' with your actual LinkedIn profile URL -->
+            <a href="#contact" class="social-icon" aria-label="LinkedIn Profile (Placeholder)" title="LinkedIn (Update link)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </a>
+            <!-- Replace '#' with your actual GitHub profile URL -->
+            <a href="#contact" class="social-icon" aria-label="GitHub Profile (Placeholder)" title="GitHub (Update link)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+              </svg>
+            </a>
+            <!-- Replace with your actual email address -->
+            <a href="mailto:alen.babu.placeholder@example.com" class="social-icon" aria-label="Email ALEN BABU" title="Email (Update address)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame glass-card">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <!-- Profile Photo Placeholder: Replace with <img src="your-photo.jpg" alt="ALEN BABU" /> -->
+            <div class="profile-placeholder" role="img" aria-label="Profile photo placeholder for ALEN BABU">
+              <svg class="profile-avatar-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+              </svg>
+              <span class="placeholder-label">Profile Photo Placeholder</span>
+              <span class="placeholder-hint">Replace with your headshot</span>
+            </div>
+            <div class="floating-chip chip-1">
+              <span class="chip-dot"></span> Web Development
+            </div>
+            <div class="floating-chip chip-2">
+              <span class="chip-dot chip-dot-cyan"></span> Python &amp; C
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About Me -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / About Me</span>
+          <h2 class="section-title">Driven by Curiosity &amp; Code</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text glass-card reveal">
+            <p>
+              I'm <strong>ALEN BABU</strong>, a student with a strong interest in web development
+              and programming. I enjoy learning how websites work and turning ideas into functional
+              digital experiences. I have explored Python and C programming and have practical
+              experience creating a small website. I believe in continuous learning, creativity,
+              and improving my technical skills through hands-on projects.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <h3 class="highlights-heading">Personal Highlights</h3>
+            <ul class="highlights-list">
+              <li class="highlight-item glass-card">
+                <span class="highlight-icon" aria-hidden="true">⚡</span>
+                <span>Passionate about technology</span>
+              </li>
+              <li class="highlight-item glass-card">
+                <span class="highlight-icon" aria-hidden="true">🌐</span>
+                <span>Interested in website development</span>
+              </li>
+              <li class="highlight-item glass-card">
+                <span class="highlight-icon" aria-hidden="true">💻</span>
+                <span>Enjoys learning programming languages</span>
+              </li>
+              <li class="highlight-item glass-card">
+                <span class="highlight-icon" aria-hidden="true">🚀</span>
+                <span>Motivated to gain practical experience</span>
+              </li>
+              <li class="highlight-item glass-card">
+                <span class="highlight-icon" aria-hidden="true">📈</span>
+                <span>Focused on continuous improvement</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Technical Skills -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Technical Skills</span>
+          <h2 class="section-title">Languages &amp; Interests</h2>
+          <p class="section-subtitle">
+            Core programming languages I have explored and development areas I am actively building in.
+          </p>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Programming Languages -->
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Programming Languages</h3>
+            <div class="skills-grid">
+              <article class="skill-card glass-card">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+                  </svg>
+                </div>
+                <h4 class="skill-name">Python</h4>
+                <p class="skill-desc">Explored for problem-solving, scripting, and building programming fundamentals.</p>
+              </article>
+
+              <article class="skill-card glass-card">
+                <div class="skill-icon-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" />
+                  </svg>
+                </div>
+                <h4 class="skill-name">C Programming</h4>
+                <p class="skill-desc">Studied core logic, structured programming, and foundational computer science concepts.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Development Interests -->
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Development Interests</h3>
+            <div class="skills-grid">
+              <article class="skill-card glass-card">
+                <div class="skill-icon-wrap skill-icon-cyan">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
+                  </svg>
+                </div>
+                <h4 class="skill-name">Website Creation</h4>
+                <p class="skill-desc">Designing and building clean, functional websites from scratch.</p>
+              </article>
+
+              <article class="skill-card glass-card">
+                <div class="skill-icon-wrap skill-icon-cyan">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
+                  </svg>
+                </div>
+                <h4 class="skill-name">Web Development</h4>
+                <p class="skill-desc">Learning modern web architecture, responsive layouts, and interactive user experiences.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. My Projects -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / My Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">
+            Practical projects demonstrating my hands-on learning. More projects will be added as I build them.
+          </p>
+        </div>
+
+        <!-- Projects are rendered dynamically from script.js for easy updates -->
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Education -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Education</span>
+          <h2 class="section-title">Academic Background</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-meta">
+                <span class="timeline-year">[Academic Year Placeholder] — [Graduation Year Placeholder]</span>
+                <span class="timeline-badge">Editable Placeholder</span>
+              </div>
+              <h3 class="timeline-degree">[Degree / Course Placeholder]</h3>
+              <p class="timeline-institution">[College / Institution Name Placeholder]</p>
+              <p class="timeline-note">
+                Update this section with your current degree or course, institution name, academic year, and expected graduation year.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Career Objective ("What I'm Looking For") -->
+    <section id="objective" class="objective section">
+      <div class="container">
+        <div class="objective-card glass-card reveal">
+          <span class="section-tag">05 / Career Objective</span>
+          <h2 class="section-title">What I'm Looking For</h2>
+          <p class="objective-text">
+            "I'm looking for an internship opportunity where I can apply my programming knowledge,
+            develop practical web development skills, learn from experienced professionals, and
+            contribute to meaningful projects."
+          </p>
+          <a href="#contact" class="btn btn-primary">
+            <span>Let's Work Together</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Resume -->
+    <section id="resume" class="resume section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06 / Resume</span>
+          <h2 class="section-title">Curriculum Vitae</h2>
+        </div>
+
+        <div class="resume-grid reveal">
+          <div class="resume-preview glass-card">
+            <div class="resume-preview-header">
+              <div class="preview-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="preview-filename">ALEN_BABU_Resume.pdf (Placeholder)</span>
+            </div>
+            <div class="resume-preview-body">
+              <svg class="resume-doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+              </svg>
+              <h3>Professional Resume Preview Placeholder</h3>
+              <p>
+                Attach your actual PDF resume file (e.g., <code>assets/ALEN_BABU_Resume.pdf</code>)
+                to enable direct download and preview.
+              </p>
+            </div>
+          </div>
+
+          <div class="resume-info glass-card">
+            <h3>Ready for Internship Opportunities</h3>
+            <p class="resume-info-desc">
+              Download my resume for a structured overview of my academic background, technical interests, and project work.
+            </p>
+
+            <div class="resume-contact-list">
+              <div class="resume-contact-item">
+                <span class="contact-label">Name</span>
+                <span class="contact-value">ALEN BABU</span>
+              </div>
+              <div class="resume-contact-item">
+                <span class="contact-label">Role</span>
+                <span class="contact-value">Student | Aspiring Web Developer</span>
+              </div>
+              <div class="resume-contact-item">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">alen.babu.placeholder@example.com</span>
+              </div>
+              <div class="resume-contact-item">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">[City / Country Placeholder]</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary" id="downloadResumeBtn">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              <span>Download Resume</span>
+            </button>
+            <p class="resume-helper-note" id="resumeNote" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Contact Me -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">07 / Contact Me</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            I'm always interested in learning, collaborating, and exploring new opportunities. Feel free
+            to contact me regarding internships, projects, or professional discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details glass-card reveal">
+            <h3>Direct Channels</h3>
+            <p>
+              Reach out directly via email or connect with me on LinkedIn and GitHub.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:alen.babu.placeholder@example.com" class="contact-link-card">
+                <span class="contact-link-icon" aria-hidden="true">✉️</span>
+                <div>
+                  <span class="contact-link-title">Email</span>
+                  <span class="contact-link-sub">alen.babu.placeholder@example.com</span>
+                </div>
+              </a>
+
+              <a href="#contact" class="contact-link-card" title="Update with your LinkedIn URL">
+                <span class="contact-link-icon" aria-hidden="true">💼</span>
+                <div>
+                  <span class="contact-link-title">LinkedIn</span>
+                  <span class="contact-link-sub">linkedin.com/in/alen-babu-placeholder</span>
+                </div>
+              </a>
+
+              <a href="#contact" class="contact-link-card" title="Update with your GitHub URL">
+                <span class="contact-link-icon" aria-hidden="true">🐙</span>
+                <div>
+                  <span class="contact-link-title">GitHub</span>
+                  <span class="contact-link-sub">github.com/alen-babu-placeholder</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship opportunity / Project inquiry" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+              </svg>
+            </button>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="footer-name">ALEN BABU</span>
+        <span class="footer-role">Aspiring Web Developer</span>
+      </div>
+
+      <div class="footer-socials" aria-label="Footer Social Links">
+        <a href="#contact" class="footer-link">LinkedIn</a>
+        <a href="#contact" class="footer-link">GitHub</a>
+        <a href="mailto:alen.babu.placeholder@example.com" class="footer-link">Email</a>
+      </div>
+
+      <div class="footer-right">
+        <p class="copyright">&copy; <span id="currentYear"></span> ALEN BABU. All rights reserved.</p>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
